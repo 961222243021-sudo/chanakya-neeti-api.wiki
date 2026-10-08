@@ -1,0 +1,1 @@
+[Wiki Home](https://github.com/961222243021-sudo/chanakya-neeti-api/wiki/Home) · [Website](https://chanakya-neeti-api.vercel.app) · Developed by **Shyam** · © 2026 Shyam. All rights reserved.
